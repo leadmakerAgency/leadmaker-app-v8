@@ -1,0 +1,5 @@
+{
+  "name": "LeadMaker Distributor v7",
+  "description": "Internal tool for bulk candidate lead upload, cleaning, deduplication, and weighted distribution to agents with an integrated mini-CRM.",
+  "requestFramePermissions": []
+}
